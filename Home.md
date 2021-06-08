@@ -1,5 +1,11 @@
 ## Volume rendering in appleseed (https://github.com/appleseedhq/appleseed)
 
+Investigate:
+* foundation/math/voxel/ - used for constructing a voxel tree used only for fast ambient occlusion?
+* renderer/kernel/lighting/ - how is renderer/kernel/volume for rendering? Uses only voxel grid foundation/math/voxelgrid.h?
+
+
+
 ### foundation/math/voxelgrid.h
 
 https://github.com/appleseedhq/appleseed/blob/master/src/appleseed/foundation/math/voxelgrid.h
