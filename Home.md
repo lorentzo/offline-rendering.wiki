@@ -14,6 +14,20 @@ It provides nearest, linear and quadratic lookup given arbitrary point expressed
 
 ### renderer/kernel/volume
 
+**volume.h/.cpp**
+
+https://github.com/appleseedhq/appleseed/blob/master/src/appleseed/renderer/kernel/volume/volume.h
+
+Contain voxel grid read from a file. 
+
+1. Read a volume file header that says 3D grid dimensions (ny, ny, nz) and if voxels contain color, density, etc. channels
+2. Create voxel grid with dimensions (ny, ny, nz) and each required channels for each voxel 
+3. For every existing channel, read values from file to voxel grid
+
+Can write voxel grid to a file. 
+
+Voxel grid is represented by foundation/math/voxelgrid.h.
+
 **occupancygrid.h/.cpp**
 
 https://github.com/appleseedhq/appleseed/blob/master/src/appleseed/renderer/kernel/volume/occupancygrid.h
