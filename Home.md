@@ -11,6 +11,10 @@ foundation/math/voxel/
 
 How to test voxelgrid?
 
+PR:
+* https://github.com/appleseedhq/appleseed/pull/2382/files
+* https://github.com/appleseedhq/appleseed/pull/2391
+
 
 
 ### foundation/math/voxelgrid.h
