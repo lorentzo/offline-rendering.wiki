@@ -42,4 +42,18 @@ Given voxel grid containing fluid density, construct occupancy grid which tells 
 
 Voxel and occupancy grid are represented via foundation/math/voxelgrid.h
 
+### renderer/kernel/shading/fastambientocclusion.h/.cpp
+
+Constructs AOVoxelTree and AOVoxelTreeIntersector.
+
+AOVoxelTree:
+* Every triange tessalation of each object in each assembly is added to voxel tree (foundation/math/voxel/voxel_builder.h and foundation/math/voxel/voxel_tree.h)
+
+AOVoxelTreeIntersector: 
+* Cnstructed voxel tree is intersected using (foundation/math/voxel/voxel_intersector.h)
+
+Fast ambient occlusion is using constructed voxel tree. For each point on object surface, cosine-weighted hemisphere of directions is created. For each direction voxel tree is used for intersection.
+
+
+
 
