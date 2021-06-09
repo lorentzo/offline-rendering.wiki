@@ -44,6 +44,8 @@ Voxel and occupancy grid are represented via foundation/math/voxelgrid.h
 
 ### renderer/kernel/shading/fastambientocclusion.h/.cpp
 
+https://github.com/appleseedhq/appleseed/blob/master/src/appleseed/renderer/kernel/shading/fastambientocclusion.h
+
 Constructs AOVoxelTree and AOVoxelTreeIntersector.
 
 AOVoxelTree:
