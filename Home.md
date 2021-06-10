@@ -100,3 +100,9 @@ https://github.com/appleseedhq/appleseed/blob/master/src/appleseed/renderer/mode
 
 Current specialization is generic volume where only homogeneous volumes are supported.
 
+It seems light transport only uses this type of volume:
+* src/appleseed/renderer/kernel/lighting/materialsamplers.cpp
+* src/appleseed/renderer/kernel/lighting/tracer.cpp
+* src/appleseed/renderer/kernel/lighting/volumelightingintegrator.cpp
+* src/appleseed/renderer/kernel/lighting/pathtracer.h
+
