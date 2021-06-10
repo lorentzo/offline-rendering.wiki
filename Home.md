@@ -9,7 +9,11 @@ foundation/math/voxel/
 renderer/kernel/lighting/
 * Currently, only homogeneous volumes are used. Understand how is this rendered.
 
-How to test voxelgrid?
+Voxelgrid:
+* renderer/kernel/volume
+* foundation/math/voxelgrid.h
+* is it used anywhere?
+* try to test it somehow.
 
 Bishev work on volumes:
 * https://github.com/biart/appleseed-volumetric-rendering-final-report/blob/master/report.md
