@@ -72,6 +72,31 @@ AOVoxelTreeIntersector:
 
 Fast ambient occlusion is using constructed voxel tree. For each point on object surface, cosine-weighted hemisphere of directions is created. For each direction voxel tree is used for intersection.
 
+### renderer/modeling
 
+**sandbox/tests/test scenes/volume/**
 
+https://github.com/appleseedhq/appleseed/tree/master/sandbox/tests/test%20scenes/volume
+
+* Material with volume examples
+* Currently, it seems that volumes are only homogeneous
+* Volume material does not require surface shader (physical, npr or diagnostic)
+
+**renderer/modeling/material/**
+
+https://github.com/appleseedhq/appleseed/blob/master/src/appleseed/renderer/modeling/material/material.h
+
+https://github.com/appleseedhq/appleseed/blob/master/src/appleseed/renderer/modeling/material/genericmaterial.cpp
+
+One type of material is volume.
+
+**renderer/modeling/volume/**
+
+https://github.com/appleseedhq/appleseed/blob/master/src/appleseed/renderer/modeling/volume/volume.h
+
+Volume provides sampling and evaluation of volume data.
+
+https://github.com/appleseedhq/appleseed/blob/master/src/appleseed/renderer/modeling/volume/genericvolume.cpp
+
+Current specialization is generic volume where only homogeneous volumes are supported.
 
