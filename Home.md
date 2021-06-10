@@ -8,7 +8,7 @@ foundation/math/voxel/
  * used for constructing a voxel tree used only for fast ambient occlusion?
  * Voxel tree built only given a mesh?
 
-* renderer/kernel/lighting/ 
+renderer/kernel/lighting/ 
  * how is renderer/kernel/volume for rendering? Uses only voxel grid foundation/math/voxelgrid.h?
 
 How to test voxelgrid?
