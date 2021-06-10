@@ -6,14 +6,14 @@ foundation/math/voxel/
  * used for constructing a voxel tree used only for fast ambient occlusion?
  * Voxel tree built only given a mesh?
 
-renderer/kernel/lighting/
-* Currently, only homogeneous volumes are used. Understand how is this rendered.
-
 Voxelgrid:
 * renderer/kernel/volume
 * foundation/math/voxelgrid.h
 * is it used anywhere?
 * try to test it somehow.
+
+renderer/kernel/lighting/
+* Currently, only homogeneous volumes are used. Understand how is this rendered.
 
 Bishev work on volumes:
 * https://github.com/biart/appleseed-volumetric-rendering-final-report/blob/master/report.md
@@ -23,6 +23,9 @@ Bishev work on volumes:
 
 Roadmap on volumes:
 * https://github.com/appleseedhq/appleseed/projects/1
+
+appleseed Discord on volumetrics:
+* https://discordapp.com/channels/430063582777049089/430069898262216733/547582243191652353
 
 
 
