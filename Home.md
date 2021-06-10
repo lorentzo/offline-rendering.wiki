@@ -18,6 +18,7 @@ renderer/kernel/lighting/
 Bishev work on volumes:
 * https://github.com/biart/appleseed-volumetric-rendering-final-report/blob/master/report.md
   * heterogenous volumes (varying density): https://www.yiningkarlli.com/projects/specdecomptracking.html
+    * VDB, octree, voxels
 * https://github.com/appleseedhq/appleseed/pull/2382/files
 * https://github.com/appleseedhq/appleseed/pull/2391
 
