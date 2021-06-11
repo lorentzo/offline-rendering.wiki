@@ -6,10 +6,9 @@ foundation/math/voxel/
  * used for constructing a voxel tree used only for fast ambient occlusion?
  * Voxel tree built only given a mesh?
 
-Voxelgrid:
-* renderer/kernel/volume
-* foundation/math/voxelgrid.h
-* is it used anywhere?
+foundation/math/voxelgrid.h
+* used in renderer/kernel/volume
+* is it used anywhere else?
 * try to test it somehow.
 
 renderer/kernel/lighting/
