@@ -1,6 +1,9 @@
 ## PBRT: volume theory
 
-Main processes:
+Invesigate:
+* https://www.pbr-book.org/3ed-2018/Volume_Scattering/Media
+
+### Main processes:
 * absorption
  *Absorption is described by the medium’s absorption cross section: probability density that light is absorbed per unit distance traveled in the medium
  * Absorption cross section may vary with both position and direction, although it is normally just a function of position. It is usually also a spectrally varying quantity.
@@ -12,7 +15,7 @@ Main processes:
 * out-scattering
  * reduces radiance along a ray due to scattering in different directions
 
-Phase functions:
+### Phase functions:
 * 1D: function of angle between input and output direction - isotropic media (response to incident illumination is (locally) invariant under rotations)
  * reciprocal
 * 4D: function of 2 directions - anisotropic media (particles arranged in a coherent structure)
@@ -21,8 +24,10 @@ Phase functions:
 * anisotropic phase function: biased scattering, multiple versions
 * widely used phase function was developed by Henyey and Greenstein
 
-Media:
+### Media:
 * various representations of volumetric scattering properties in a region of space
+* key operation that Medium implementations must perform is to compute the beam transmittance
+ * estimate of the transmittance on the interval between the ray origin and the point at a distance of Ray::tMax from the origin
 
 Attenuation or extinction: combined effect of absorption and out-scattering
 Transmittance: fraction of light transmitted from one point to another, accounting for absorption and out-scattering, but ignoring emission and in-scattering
