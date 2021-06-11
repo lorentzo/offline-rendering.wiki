@@ -1,3 +1,34 @@
+## PBRT: volume theory
+
+Main processes:
+* absorption
+ *Absorption is described by the medium’s absorption cross section: probability density that light is absorbed per unit distance traveled in the medium
+ * Absorption cross section may vary with both position and direction, although it is normally just a function of position. It is usually also a spectrally varying quantity.
+* Total fraction of light absorbed for a ray: assume that the ray travels a distance d in direction w through the medium starting at point p
+* emission
+* in-scattering
+ * increased radiance due to scattering from other directions
+ * phase functions
+* out-scattering
+ * reduces radiance along a ray due to scattering in different directions
+
+Phase functions:
+* 1D: function of angle between input and output direction - isotropic media (response to incident illumination is (locally) invariant under rotations)
+ * reciprocal
+* 4D: function of 2 directions - anisotropic media (particles arranged in a coherent structure)
+ * more involved kind of reciprocity relation
+* isotropic phase function: equal scattering in all directions and is thus independent of either of the two directions
+* anisotropic phase function: biased scattering, multiple versions
+* widely used phase function was developed by Henyey and Greenstein
+
+Media:
+* various representations of volumetric scattering properties in a region of space
+
+Attenuation or extinction: combined effect of absorption and out-scattering
+Transmittance: fraction of light transmitted from one point to another, accounting for absorption and out-scattering, but ignoring emission and in-scattering
+ * possible to incrementally compute transmittance at multiple points along a ray
+ * Negated: optical thickness. In a homogeneous medium: Beer’s law.
+
 ## Volume rendering in appleseed (https://github.com/appleseedhq/appleseed)
 
 Investigate:
