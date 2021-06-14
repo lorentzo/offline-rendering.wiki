@@ -55,8 +55,13 @@ DEV:
 Types:
 * HomogeneousMedium; 
   * Henyey–Greenstein phase function (in-scattering)
-  *constant absorption cross section (apsorption) and scattering coeff (out-scattering) - constant transmittance
+  * constant absorption cross section (apsorption) and scattering coeff (out-scattering) - constant transmittance - use Beer’s law!
 
+* 3D Grids
+  * stores medium densities at a regular 3D grid of positions, similar to the way that the ImageTexture represents images with a 2D grid of samples. These samples are interpolated to compute the density at positions between the sample points.
+  * constructor takes a 3D array of user-supplied density values, thus allowing a variety of sources of data (physical simulation, CT scan, etc.). Caller also supplies baseline values of apsorption cross section, scattering coeff, and phase function params to the constructor
+  * Provides density(point p) function which is called by intersection/sampler. density(point p) reconstructes volume density function at point p 
+    * grid samples p are assumed in [0,1]3 - The WorldToMedium transformation should be used to place the GridDensityMedium in the scene. Calculate voxel coordinates, handle out-of-array indices, interpolate density.
 
 ## Volume rendering in appleseed (https://github.com/appleseedhq/appleseed)
 
