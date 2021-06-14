@@ -53,7 +53,9 @@ DEV:
 * Intersection: returns the first intersection with a light-scattering surface along the given ray as well as the beam transmittance up to that point
 
 Types:
-* HomogeneousMedium; Henyey–Greenstein phase function; constant
+* HomogeneousMedium; 
+  * Henyey–Greenstein phase function (in-scattering)
+  *constant absorption cross section (apsorption) and scattering coeff (out-scattering) - constant transmittance
 
 
 ## Volume rendering in appleseed (https://github.com/appleseedhq/appleseed)
