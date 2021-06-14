@@ -27,13 +27,18 @@ Invesigate:
  * Negated: optical thickness. In a homogeneous medium: Beer’s law.
 
 ### Phase functions:
-* 1D: function of angle between input and output direction - isotropic media (response to incident illumination is (locally) invariant under rotations)
+
+1D: function of angle between input and output direction - **isotropic media** (response to incident illumination is (locally) invariant under rotations)
  * reciprocal
-* 4D: function of 2 directions - anisotropic media (particles arranged in a coherent structure)
+
+4D: function of 2 directions - **anisotropic media** (particles arranged in a coherent structure)
  * more involved kind of reciprocity relation
-* isotropic phase function: equal scattering in all directions and is thus independent of either of the two directions
-* anisotropic phase function: biased scattering, multiple versions
-* widely used phase function was developed by Henyey and Greenstein
+
+**isotropic phase function**: equal scattering in all directions and is thus independent of either of the two directions
+
+**anisotropic phase function**: biased scattering, multiple versions
+
+**Henyey and Greenstein:** widely used phase function was developed by 
 
 ### Media:
 * various representations of volumetric scattering properties in a region of space
