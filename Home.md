@@ -41,10 +41,19 @@ Invesigate:
 **Henyey and Greenstein:** widely used phase function was developed by 
 
 ### Media:
-* various representations of volumetric scattering properties in a region of space
-* key operation that Medium implementations must perform is to compute the beam transmittance
+
+Various representations of volumetric scattering properties in a region of space
+
+Key operation that Medium implementations must perform is to compute the beam transmittance
  * estimate of the transmittance on the interval between the ray origin and the point at a distance of Ray::tMax from the origin
 
+DEV:
+* spatial distribution and extent of media in a scene is defined by associating Medium instances with the camera, lights, and primitives in the scene
+* In pbrt, the boundary between two different types of scattering media is always represented by the surface of a GeometricPrimitive
+* Intersection: returns the first intersection with a light-scattering surface along the given ray as well as the beam transmittance up to that point
+
+Types:
+* HomogeneousMedium; Henyey–Greenstein phase function; constant
 
 
 ## Volume rendering in appleseed (https://github.com/appleseedhq/appleseed)
