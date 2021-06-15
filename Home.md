@@ -2,6 +2,8 @@
 
 Invesigate:
 * https://www.pbr-book.org/3ed-2018/Volume_Scattering/Media
+* https://github.com/mmp/pbrt-v3/blob/master/src/core/medium.h
+* https://github.com/mmp/pbrt-v3/blob/master/src/media/grid.h
 
 ### Main processes:
 
