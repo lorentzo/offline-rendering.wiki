@@ -187,15 +187,17 @@ It seems light transport only uses this type of volume:
 
 https://github.com/appleseedhq/appleseed/blob/master/src/appleseed/renderer/modeling/surfaceshader/diagnosticsurfaceshader.h
 
-It is called after the intersection on object surface is found. That is:
-* after sample renderer intersection src/appleseed/renderer/kernel/rendering/generic/genericsamplerenderer.cpp
-* after src/appleseed/renderer/kernel/shading/shadingengine.cpp in surface_shader->evaluate()
-* where surface shader can be diagnostic surface shader
-
-It contains all information about shading point. 
+1. Frame, tile, pixel: sample renderer intersection src/appleseed/renderer/kernel/rendering/generic/genericsamplerenderer.cpp
+  * here, the primary ray is constructed and the intersection is found: kernel/intersection: intersector, assemblytreeintersector, triangletreeintersector, triangle.intersect()
+  * intersector and tracter are saved in shading_context
+  * intersection information and ray information is saved in shadingpoint
+2. Shading engine is called with shading_context and shadingpoint src/appleseed/renderer/kernel/shading/shadingengine.cpp
+  * here, surface shader (physicalsurfaceshader, diagnosticsurfaceshader) and environment shader is decided
+3. Diagnostic surface shader is called
+  * shadingpoint and shading_context are at disposal.
 
 Problem: how to sample a voxel grid? appleseed/foundation/math/voxelgrid.h
 * Intersection shape is needed?
-* How to get fat intersection point?
+* How to get far intersection point?
 * How to sample the space in which voxel grid is?
 
