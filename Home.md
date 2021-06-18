@@ -202,3 +202,8 @@ For diagnosticSS figure out:
 * sample between first and second intersection
 * use function or voxel grid (appleseed/foundation/math/voxelgrid.h) for evaluation
 
+### API
+
+Object, intersection, material can be defined in api: 
+* https://github.com/appleseedhq/appleseed/blob/master/sandbox/examples/cpp/sphereobject/sphereobject.cpp
+* Invesigate!
