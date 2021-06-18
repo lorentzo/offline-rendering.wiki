@@ -196,8 +196,9 @@ https://github.com/appleseedhq/appleseed/blob/master/src/appleseed/renderer/mode
 3. Diagnostic surface shader is called
   * shadingpoint and shading_context are at disposal.
 
-Problem: how to sample a voxel grid? appleseed/foundation/math/voxelgrid.h
-* Intersection shape is needed?
-* How to get far intersection point?
-* How to sample the space in which voxel grid is?
+For diagnosticSS figure out:
+* how to construct a ray at shadingpoint in primary ray direction
+* how to call intersector with this ray
+* sample between first and second intersection
+* use function or voxel grid (appleseed/foundation/math/voxelgrid.h) for evaluation
 
